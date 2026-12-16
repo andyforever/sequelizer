@@ -18,7 +18,7 @@
   "license": "MIT",
   "devDependencies": {
     "electron": "^45.7.0",
-    "tedious": "^2.3.1"
+    "tedious": "^20.4.1"
   },
   "dependencies": {
     "electron": "latest",
